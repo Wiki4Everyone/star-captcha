@@ -1,6 +1,6 @@
 # Star captcha
 
-Two separate puzzles. They do not share a picture.
+Two separate captchas. They do not share a picture.
 
 ## Type the number
 
@@ -8,7 +8,7 @@ Three stars, different sizes, with scratch lines of random direction, length, th
 
 ## Drag
 
-Six stars, from 5 to 10 points, different sizes, not in a grid. The scratch lines are denser than on the typed puzzle. Drag the numbered block onto the star with that many points. The block stays inside the picture. It counts when the center of the block is inside the circle around that star. The circle reaches the star's farthest point.
+Six stars, from 5 to 10 points, different sizes, not in a grid. The scratch lines are denser than on the typed captcha. Drag the numbered block onto the star with that many points. The block stays inside the picture. It counts when the center of the block is inside the circle around that star. The circle reaches the star's farthest point.
 
 Three wrong answers replace the picture.
 
